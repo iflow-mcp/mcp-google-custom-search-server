@@ -1,9 +1,12 @@
 {
-  "name": "mcp-google-custom-search-server",
+  "name": "@iflow-mcp/mcp-google-custom-search-server",
   "version": "1.0.0",
   "description": "MCP server for Google Custom Search API",
   "type": "module",
   "main": "build/index.js",
+  "bin": {
+    "mcp-google-custom-search-server": "build/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "node build/index.js",
